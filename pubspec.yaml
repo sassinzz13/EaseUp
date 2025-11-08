@@ -1,0 +1,38 @@
+name: easeup
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo/logo.png
+    - assets/backgrounds/background.png
+    - assets/extra/draw.png
+    - assets/extra/therapist.png
+    - assets/extra/writing.png
+    - assets/extra/questions.png
+    - assets/extra/boy.png
+    - assets/extra/girl.png
+    - assets/extra/blob.png
+    - assets/extra/leaf.png
+    - assets/extra/google.png
+  fonts:
+    - family: Yellowtail
+      fonts:
+        - asset: assets/fonts/Yellowtail-Regular.ttf
+        - asset: assets/fonts/DMSans-Italic-VariableFont_opsz,wght.ttf
+        - asset: assets/fonts/DMSans-VariableFont_opsz,wght.ttf
+
